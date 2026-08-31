@@ -32,7 +32,9 @@
     font-size: .7rem; font-weight: 500; text-transform: uppercase; letter-spacing: .08em;
     color: rgba(243,236,247,.55); border: 1px solid rgba(243,236,247,.2); border-radius: 999px;
     padding: .4rem .9rem; backdrop-filter: blur(6px); background: rgba(12,3,19,.3);
+    text-decoration: none; transition: border-color .25s, color .25s;
   }
+  a.brand-badge:hover { border-color: rgba(243,236,247,.5); color: rgba(243,236,247,.85); }
 
   .hero-content {
     padding: 0 1.5rem; display: flex; flex-direction: column; align-items: center;
@@ -121,7 +123,7 @@
 <div class="hero-overlay" id="heroOverlay">
   <div class="hero-topbar">
     <div class="brand">Cairn</div>
-    <div class="brand-badge">Free on Gumroad</div>
+    <a class="brand-badge" href="https://dylbarajas.gumroad.com/l/cairn-free" target="_blank" rel="noopener">Free on Gumroad</a>
   </div>
   <div class="hero-content" id="heroContent">
     <div class="eyebrow"><span class="dot"></span>Claude + Obsidian, packaged</div>
